@@ -1,0 +1,71 @@
+h1 {
+    text-align: center;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(0, 0, 0);
+}
+
+p,
+h2 {
+    color: white
+}
+
+body {
+    background: linear-gradient(rgb(255, 255, 255), f#000000);
+    height: 100vh;
+    margin: 0;
+}
+
+header {
+    background-color: rgb(73, 73, 73);
+    padding: 5px
+}
+
+.rodape {
+    align-items: center;
+    margin-bottom: auto;
+    margin-top: 380px;
+}
+
+.rodape-c {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+#palavra {
+    font-size: 28px;
+    letter-spacing: 10px;
+    margin-bottom: 20px;
+}
+
+#mensagem {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+button {
+    margin: 5px;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #0077ff;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #005fcc;
+}
+
+#letras button {
+    width: 35px;
+}
+
+
+/*0f151b
+/*0f151b
+/*0f151b
