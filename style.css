@@ -7,8 +7,7 @@ body {
     background-color: rgb(0, 0, 0);
 }
 
-p,
-h2 {
+p, h2 {
     color: white
 }
 
@@ -26,7 +25,8 @@ header {
 .rodape {
     align-items: center;
     margin-bottom: auto;
-    margin-top: 380px;
+    margin-top: 500px;
+    /*380*/
 }
 
 .rodape-c {
@@ -65,7 +65,10 @@ button:hover {
     width: 35px;
 }
 
+#letras-escolhidas {
+    color: #ffffff;
+    font-weight: bold;
+}
 
-/*0f151b
-/*0f151b
-/*0f151b
+
+/*0f151b*/
