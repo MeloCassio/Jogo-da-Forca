@@ -1,4 +1,4 @@
-const palavras = ["HUGO SOUZA", "YURI ALBERTO", "GARRO", "MEMPHIS", "RONALDO", "EMERSON SHEIK", "CASSIO", "MARCELINHO CARIOCA", "ROBERTO CARLOS", "CRAQUE NETO", "ROMERO"]
+const palavras = ["HUGO SOUZA", "YURI ALBERTO", "GARRO", "MEMPHIS", "RONALDO", "EMERSON SHEIK", "CASSIO", "MARCELINHO CARIOCA", "ROBERTO CARLOS", "CRAQUE NETO", "ROMERO", "DR SOCRATES"]
 const palavra = palavras[Math.floor(Math.random() * palavras.length)];
 
 let resposta = Array.from(palavra, char => (char === " " ? "-" : "_"));
